@@ -1,0 +1,9 @@
+{type}({scope}): {what changed, lower case, no period}
+
+- {Behaviour change, as a user of the interface sees it}
+- New / changed interface(s):
+  {METHOD} {route}   body {…}
+  {rules: limits, idempotency, error codes, permission}
+- {Domain / storage changes; migration yes/no}
+- {What stayed unchanged when someone could expect otherwise}
+- {Tests added}
